@@ -1,1 +1,8 @@
-Welcome to the MooImageTip wiki!
+*MooImageTip* is a simple MooTools plugin that displays image tooltips when you rollover links and thumbnails.
+Go to "*MooTools Forge plugin page*":http://www.mootools.net/forge/p/mooimagetip.
+
+!http://github.com/lorenzos/MooImageTip/raw/master/Graphics/logo.png!
+
+* "*Demo*":http://jsfiddle.net/znTbE/
+* *[[HowTo]]*
+* *[[Docs]]*
