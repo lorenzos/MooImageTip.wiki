@@ -1,0 +1,24 @@
+For an usage example see *[[HowTo]]* or a complete "*Demo*":http://jsfiddle.net/znTbE/.
+
+h3. *Implements:*
+* Options
+* Events
+
+h3. *Syntax and options:*
+
+bc.    var myImageTip = new MooImageTip(options);
+
+* @options@ (object, optional): Initial options for the class. 
+** @offset@: An object like @{x: 16, y: 16}@, that specify the distance of the tip from the mouse cursor (default {x; 16, y: 16}).
+** @className@: Class name of the links to parse (default @"imagetip"@).
+** @tipId@: ID for the tip element, for styling (default @"mooimagetip"@).
+** @follow@: If @TRUE@ (default) tip will follow mouse cursor movements.
+** @fx@: An object for additional Fx options (tip fade in/out).
+
+h3. *Events:*
+* @shown(me, tip)@: Fires when the tip is shown. @me@ is the MooImageTip object, @tip@ is the created element.
+* @hide(me)@: Fires when mouse the tip is completely faded out. @me@ is the MooImageTip object.
+* @hiding(me, tip)@: Fires when tip is starting to hide. @me@ is the MooImageTip object, @tip@ is the tip element.
+
+h3. *Methods:*
+* @getTipId()@: Gets the tip element ID.
