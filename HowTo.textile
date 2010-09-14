@@ -1,0 +1,44 @@
+Examples rule! See also *[[Docs]]*.
+
+*JS sample:*
+
+bc.. 	// Just create the object in the DOM ready event
+	window.addEvent('domready', function() {
+		var myImageTip = new MooImageTip();
+	});
+	
+	// If you want to customize the tip, you can use some options
+	window.addEvent('domready', function() {
+		var myAdvancedImageTip = new MooImageTip({
+			offset: {x: 4, y: 4},		// This will move the tip relative to mouse position
+			className: 'mylinks',		// This is the links class name
+			tipId: 'mytip',				// This is the tip ID, for styling
+			follow: false,				// Tip will not follow the mouse cursor
+			fx: { duration: 'short' }	// Additional Fx options
+		});
+	});
+
+p. *HTML code:*
+
+bc.. 	<div>
+		Standard tip:
+		<a href="#" class="imagetip" rel="image.jpg" title="Label">example link</a>.
+	</div>
+	
+	<div>
+		Customized tip:
+		<a href="#" class="mylinks" rel="image.jpg" title="Label">example link</a>.
+	</div>
+
+p. *CSS rules:*
+
+bc.. 	/* Standard tip styling (default ID is "mooimagetip") */
+	#mooimagetip {
+		padding: 5px;
+		background-color: #CCCCCC; }
+
+	/* Customized tip styling (our ID is "mytip") */
+	#mytip {
+		padding: 5px;
+		background-color: #CCCCFF;
+	}
