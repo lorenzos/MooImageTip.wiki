@@ -1,4 +1,4 @@
-For an usage example see *[[HowTo]]* or a complete "*Demo*":http://jsfiddle.net/znTbE/.
+For an usage example see *[[HowTo]]* or a complete "*Demo*":http://jsfiddle.net/znTbE/350/.
 
 h3. *Implements:*
 * Options
@@ -14,6 +14,7 @@ bc.    var myImageTip = new MooImageTip(options);
 ** @tipId@: ID for the tip element, for styling (default @"mooimagetip"@).
 ** @follow@: If @TRUE@ (default) tip will follow mouse cursor movements.
 ** @fx@: An object for additional Fx options (tip fade in/out).
+** @source@: Attribute name in which you place the image URL (default @"data-image"@).
 
 h3. *Events:*
 * @shown(me, tip)@: Fires when the tip is shown. @me@ is the MooImageTip object, @tip@ is the created element.
