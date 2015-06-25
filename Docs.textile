@@ -1,4 +1,4 @@
-For an usage example see *[[HowTo]]* or a complete "*Demo*":http://jsfiddle.net/znTbE/350/.
+For an usage example see *[[HowTo]]* or a complete "*Demo*":http://jsfiddle.net/znTbE/389/.
 
 h3. *Implements:*
 * Options
