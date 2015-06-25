@@ -3,6 +3,6 @@ Go to "*MooTools Forge plugin page*":http://www.mootools.net/forge/p/mooimagetip
 
 !http://github.com/lorenzos/MooImageTip/raw/master/Graphics/logo.png!
 
-* "*Demo*":http://jsfiddle.net/znTbE/350/
+* "*Demo*":http://jsfiddle.net/znTbE/389/
 * *[[HowTo]]*
 * *[[Docs]]*
